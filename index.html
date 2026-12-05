@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The -anything series · AI agent skills that turn anything into a subway map, periodic table, iceberg chart, tier list or alignment chart</title>
-<meta name="description" content="Free, open-source agent skills for Claude Code, Codex, Cursor and Gemini CLI. Your AI agent writes a short text file and a zero-dependency renderer draws it as a subway map, a periodic table, an iceberg chart, a tier list or an alignment chart. Each one also has a free playground in the browser.">
+<title>The -anything series · AI agent skills that turn anything into a subway map, periodic table, iceberg chart, tier list, alignment chart or tech radar</title>
+<meta name="description" content="Free, open-source agent skills for Claude Code, Codex, Cursor and Gemini CLI. Your AI agent writes a short text file and a zero-dependency renderer draws it as a subway map, a periodic table, an iceberg chart, a tier list, an alignment chart or a tech radar. Each one also has a free playground in the browser.">
 <link rel="canonical" href="https://zszdsze.github.io/">
 <link rel="alternate" hreflang="en" href="https://zszdsze.github.io/?lang=en">
 <link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/?lang=zh">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zszdsze.github.io/">
 <meta property="og:title" content="The -anything series: turn anything into a picture">
-<meta property="og:description" content="Open-source agent skills that draw subway maps, periodic tables, iceberg charts, tier lists and alignment charts of anything.">
+<meta property="og:description" content="Open-source agent skills that draw subway maps, periodic tables, iceberg charts, tier lists, alignment charts and tech radars of anything.">
 <meta property="og:image" content="https://zszdsze.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,20 +27,21 @@
   "name": "The -anything series",
   "url": "https://zszdsze.github.io/",
   "inLanguage": ["en", "zh-Hans"],
-  "description": "Open-source agent skills that turn anything into a subway map, a periodic table, an iceberg chart, a tier list or an alignment chart.",
+  "description": "Open-source agent skills that turn anything into a subway map, a periodic table, an iceberg chart, a tier list, an alignment chart or a tech radar.",
   "hasPart": [
     { "@type": "SoftwareApplication", "name": "metro-anything", "alternateName": "Subway map maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/metro-anything/", "sameAs": "https://github.com/zszdsze/metro-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into a subway map: learning paths, architectures, roadmaps, histories and stories." },
     { "@type": "SoftwareApplication", "name": "periodic-anything", "alternateName": "Periodic table generator", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/periodic-anything/", "sameAs": "https://github.com/zszdsze/periodic-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into a periodic table: the building blocks of any topic as a classic periodic-table poster." },
     { "@type": "SoftwareApplication", "name": "iceberg-anything", "alternateName": "Iceberg chart maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/iceberg-anything/", "sameAs": "https://github.com/zszdsze/iceberg-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into an iceberg chart: from what everyone knows to what almost nobody does." },
     { "@type": "SoftwareApplication", "name": "tierlist-anything", "alternateName": "Tier list maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/tierlist-anything/", "sameAs": "https://github.com/zszdsze/tierlist-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into a tier list: ranked from S to D with a reason for every pick, and tiles readers can drag to re-rank." },
-    { "@type": "SoftwareApplication", "name": "alignment-chart-anything", "alternateName": "Alignment chart maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/alignment-chart-anything/", "sameAs": "https://github.com/zszdsze/alignment-chart-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into an alignment chart: Lawful Good to Chaotic Evil or your own axes, a reason and a source in every cell, and cells readers can swap." }
+    { "@type": "SoftwareApplication", "name": "alignment-chart-anything", "alternateName": "Alignment chart maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/alignment-chart-anything/", "sameAs": "https://github.com/zszdsze/alignment-chart-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into an alignment chart: Lawful Good to Chaotic Evil or your own axes, a reason and a source in every cell, and cells readers can swap." },
+    { "@type": "SoftwareApplication", "name": "tech-radar-anything", "alternateName": "Tech radar generator", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/tech-radar-anything/", "sameAs": "https://github.com/zszdsze/tech-radar-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into an alignment chart: Lawful Good to Chaotic Evil or your own axes, a reason and a source in every cell, and cells readers can swap." }
   ]
 }
 </script>
 <style>
 :root {
   --bg: #ffffff; --panel: #f6f7f9; --ink: #1b1b1f; --muted: #6f7079; --line: #e3e5ea; --accent: #2f6fdb; --code: #f3f4f6;
-  --metro: #e5484d; --periodic: #3e63dd; --iceberg: #12a594; --tierlist: #f08c00; --alignment: #8e4ec6;
+  --metro: #e5484d; --periodic: #3e63dd; --iceberg: #12a594; --tierlist: #f08c00; --alignment: #8e4ec6; --radar: #30a46c;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   color-scheme: light dark;
@@ -151,13 +152,14 @@ footer a { color: var(--muted); }
   <div class="wrap hero">
     <div class="eyebrow" data-i18n="hero.eyebrow">The -anything series · open source</div>
     <h1 data-i18n="hero.title">Turn anything into a picture.</h1>
-    <p class="lede" data-i18n-html="hero.lede">Five agent skills for <b>Claude Code</b>, <b>Codex</b>, <b>Cursor</b>, <b>Gemini CLI</b> and <b>OpenCode</b>. Your agent writes a short text file; a renderer with no dependencies draws it as SVG, interactive HTML or PNG. No agent at hand? Type in the free playground instead.</p>
+    <p class="lede" data-i18n-html="hero.lede">Six agent skills for <b>Claude Code</b>, <b>Codex</b>, <b>Cursor</b>, <b>Gemini CLI</b> and <b>OpenCode</b>. Your agent writes a short text file; a renderer with no dependencies draws it as SVG, interactive HTML or PNG. No agent at hand? Type in the free playground instead.</p>
     <div class="lines">
       <a class="line" href="#metro" style="--c:var(--metro)"><i></i>metro-anything <span data-i18n="chip.metro">subway maps</span></a>
       <a class="line" href="#periodic" style="--c:var(--periodic)"><i></i>periodic-anything <span data-i18n="chip.periodic">periodic tables</span></a>
       <a class="line" href="#iceberg" style="--c:var(--iceberg)"><i></i>iceberg-anything <span data-i18n="chip.iceberg">iceberg charts</span></a>
       <a class="line" href="#tierlist" style="--c:var(--tierlist)"><i></i>tierlist-anything <span data-i18n="chip.tierlist">tier lists</span></a>
       <a class="line" href="#alignment" style="--c:var(--alignment)"><i></i>alignment-chart-anything <span data-i18n="chip.alignment">alignment charts</span></a>
+      <a class="line" href="#radar" style="--c:var(--radar)"><i></i>tech-radar-anything <span data-i18n="chip.radar">tech radars</span></a>
     </div>
   </div>
 
@@ -249,6 +251,24 @@ footer a { color: var(--muted); }
         <figcaption data-i18n="alignment.cap">The AI Alignment Alignment Chart: from Constitutional AI to Sydney, every cell with its paper.</figcaption>
       </figure>
     </article>
+
+    <article class="tool" id="radar" style="--c:var(--radar)">
+      <div class="text">
+        <div class="kind"><i></i><span data-i18n="radar.kind">Tech radar generator</span></div>
+        <h3>tech-radar-anything</h3>
+        <p data-i18n="radar.desc">Adopt, Trial, Assess and Hold, with quadrants of your own. The agent says whose radar it is, checks every candidate in the official docs and repositories, and places each tool, technique and practice in a ring with a one-sentence reason and a source. Readers who disagree drag a blip to another ring and send their radar back as a link.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://zszdsze.github.io/tech-radar-anything/" data-lang-href><span data-i18n="open">Open the playground</span> →</a>
+          <a class="btn" href="https://github.com/zszdsze/tech-radar-anything">★ <span data-i18n="star">Star on GitHub</span></a>
+          <a class="btn" href="https://zszdsze.github.io/tech-radar-anything/examples/ai-coding.html" data-zh-href="https://zszdsze.github.io/tech-radar-anything/examples/ai-coding.zh.html" data-i18n="radar.read">Drag a blip</a>
+        </div>
+        <div class="cmd"><code>npx skills add zszdsze/tech-radar-anything</code><button class="copy" type="button" data-i18n="copy">Copy</button></div>
+      </div>
+      <figure style="margin:0">
+        <a class="shot" href="https://zszdsze.github.io/tech-radar-anything/examples/ai-coding.html" data-zh-href="https://zszdsze.github.io/tech-radar-anything/examples/ai-coding.zh.html"><img src="img/card-radar.webp" data-zh-src="img/card-radar-zh.webp" width="1200" height="921" alt="The AI Coding Radar, drawn by tech-radar-anything" data-zh-alt="AI 编程技术雷达，用 tech-radar-anything 画成"></a>
+        <figcaption data-i18n="radar.cap">The AI Coding Radar: 29 agents, editors, building blocks and practices, every one with its source.</figcaption>
+      </figure>
+    </article>
   </div>
 
   <section id="gallery">
@@ -262,7 +282,7 @@ footer a { color: var(--muted); }
   <section id="install">
     <div class="wrap">
       <h2 data-i18n="install.title">Install</h2>
-      <p class="sub" data-i18n="install.sub">Each skill is a folder of instructions plus a renderer that needs only Node 18 or later; PNG export also uses a Chrome, Edge or Brave you already have. Install one, or all five.</p>
+      <p class="sub" data-i18n="install.sub">Each skill is a folder of instructions plus a renderer that needs only Node 18 or later; PNG export also uses a Chrome, Edge or Brave you already have. Install one, or all six.</p>
       <div class="install">
         <div class="box">
           <h3><span data-i18n="install.any">Any agent</span><button class="copy" type="button" data-i18n="copy">Copy</button></h3>
@@ -271,7 +291,8 @@ footer a { color: var(--muted); }
 npx skills add zszdsze/periodic-anything
 npx skills add zszdsze/iceberg-anything
 npx skills add zszdsze/tierlist-anything
-npx skills add zszdsze/alignment-chart-anything</code></pre>
+npx skills add zszdsze/alignment-chart-anything
+npx skills add zszdsze/tech-radar-anything</code></pre>
         </div>
         <div class="box">
           <h3><span data-i18n="install.cc">Claude Code plugins</span><button class="copy" type="button" data-i18n="copy">Copy</button></h3>
@@ -285,10 +306,12 @@ claude plugin install iceberg@iceberg-anything
 claude plugin marketplace add zszdsze/tierlist-anything
 claude plugin install tierlist@tierlist-anything
 claude plugin marketplace add zszdsze/alignment-chart-anything
-claude plugin install alignment@alignment-chart-anything</code></pre>
+claude plugin install alignment@alignment-chart-anything
+claude plugin marketplace add zszdsze/tech-radar-anything
+claude plugin install radar@tech-radar-anything</code></pre>
         </div>
       </div>
-      <p class="ask" data-i18n-html="install.ask">Then just ask: <q>Draw the history of AI as a subway map</q>, <q>Make a periodic table of coffee</q>, <q>Make an iceberg of things people don't know about LLMs</q>, <q>Rank the vector databases as a tier list</q>, <q>Make an alignment chart of the Git commands</q>.</p>
+      <p class="ask" data-i18n-html="install.ask">Then just ask: <q>Draw the history of AI as a subway map</q>, <q>Make a periodic table of coffee</q>, <q>Make an iceberg of things people don't know about LLMs</q>, <q>Rank the vector databases as a tier list</q>, <q>Make an alignment chart of the Git commands</q>, <q>Make a tech radar of the AI coding tools</q>.</p>
     </div>
   </section>
 
@@ -299,9 +322,9 @@ claude plugin install alignment@alignment-chart-anything</code></pre>
       <figure style="margin:0">
         <a href="https://github.com/zszdsze"><picture>
           <source srcset="img/map-dark.webp" media="(prefers-color-scheme: dark)">
-          <img src="img/map.webp" width="1800" height="427" loading="lazy" alt="A subway map of the -anything series: metro-anything, periodic-anything, iceberg-anything, tierlist-anything and alignment-chart-anything as interchange stations">
+          <img src="img/map.webp" width="1800" height="379" loading="lazy" alt="A subway map of the -anything series: metro-anything, periodic-anything, iceberg-anything, tierlist-anything, alignment-chart-anything and tech-radar-anything as interchange stations">
         </picture></a>
-        <figcaption data-i18n="map.cap">24 lines of text, drawn by metro-anything.</figcaption>
+        <figcaption data-i18n="map.cap">26 lines of text, drawn by metro-anything.</figcaption>
       </figure>
     </div>
   </section>
@@ -310,14 +333,14 @@ claude plugin install alignment@alignment-chart-anything</code></pre>
 <footer>
   <div class="wrap">
     <span data-i18n="foot.license">Open source under the MIT license. Built with Claude Code.</span>
-    <span><a href="https://github.com/zszdsze/metro-anything">metro-anything</a> · <a href="https://github.com/zszdsze/periodic-anything">periodic-anything</a> · <a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a> · <a href="https://github.com/zszdsze/tierlist-anything">tierlist-anything</a> · <a href="https://github.com/zszdsze/alignment-chart-anything">alignment-chart-anything</a> · <a href="https://github.com/zszdsze">github.com/zszdsze</a></span>
+    <span><a href="https://github.com/zszdsze/metro-anything">metro-anything</a> · <a href="https://github.com/zszdsze/periodic-anything">periodic-anything</a> · <a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a> · <a href="https://github.com/zszdsze/tierlist-anything">tierlist-anything</a> · <a href="https://github.com/zszdsze/alignment-chart-anything">alignment-chart-anything</a> · <a href="https://github.com/zszdsze/tech-radar-anything">tech-radar-anything</a> · <a href="https://github.com/zszdsze">github.com/zszdsze</a></span>
   </div>
 </footer>
 <div class="toast" id="toast"></div>
 
 <script>
 const SITE = 'https://zszdsze.github.io/';
-// [tool, image name, title, width, height] — links go to the full-size image; icebergs to the explained page, tier lists and alignment charts to the page you can rearrange
+// [tool, image name, title, width, height] — links go to the full-size image; icebergs to the explained page, tier lists, alignment charts and radars to the page you can rearrange
 const GALLERY = [
   ['metro', 'claude-code', 'The Claude Code Metro', 651, 440],
   ['metro', 'ai-history', 'The AI Metro', 1131, 440],
@@ -344,17 +367,24 @@ const GALLERY = [
   ['alignment', 'claude-code', 'The Claude Code Alignment Chart', 539, 440],
   ['alignment', 'xiyouji', '原著《西游记》阵营九宫格', 648, 440],
   ['alignment', 'ai-agent', 'What Counts as an AI Agent?', 573, 440],
+  ['radar', 'ai-coding', 'The AI Coding Radar', 574, 440],
+  ['radar', 'ai-coding.zh', 'AI 编程技术雷达', 574, 440],
+  ['radar', 'llm-apps', 'The LLM App Engineering Radar', 574, 440],
+  ['radar', 'learn-llms', 'Learning to Build with LLMs', 599, 440],
 ];
-const KIND = { en: { metro: 'subway map', periodic: 'periodic table', iceberg: 'iceberg', tierlist: 'tier list', alignment: 'alignment chart' }, zh: { metro: '地铁图', periodic: '元素周期表', iceberg: '冰山图', tierlist: '排行榜', alignment: '阵营九宫格' } };
+// the repository of each tool, where it is not "<tool>-anything", and the tools whose examples link to their interactive page
+const REPO = { alignment: 'alignment-chart-anything', radar: 'tech-radar-anything' };
+const PAGES = new Set(['iceberg', 'tierlist', 'alignment', 'radar']);
+const KIND = { en: { metro: 'subway map', periodic: 'periodic table', iceberg: 'iceberg', tierlist: 'tier list', alignment: 'alignment chart', radar: 'tech radar' }, zh: { metro: '地铁图', periodic: '元素周期表', iceberg: '冰山图', tierlist: '排行榜', alignment: '阵营九宫格', radar: '技术雷达' } };
 
 const I18N = { zh: {
-  'meta.title': '-anything 系列 · 把任何东西画成地铁图、元素周期表、冰山图、排行榜、阵营九宫格的 AI Agent Skills',
-  'meta.desc': '免费开源的 Agent Skills，支持 Claude Code、Codex、Cursor、Gemini CLI。AI 写一个很短的文本文件，零依赖的渲染器把它画成地铁线路图、元素周期表、冰山图、排行榜或阵营九宫格。每个工具都有免费的在线编辑器。',
+  'meta.title': '-anything 系列 · 把任何东西画成地铁图、元素周期表、冰山图、排行榜、阵营九宫格、技术雷达的 AI Agent Skills',
+  'meta.desc': '免费开源的 Agent Skills，支持 Claude Code、Codex、Cursor、Gemini CLI。AI 写一个很短的文本文件，零依赖的渲染器把它画成地铁线路图、元素周期表、冰山图、排行榜、阵营九宫格或技术雷达。每个工具都有免费的在线编辑器。',
   'nav.tools': '工具', 'nav.gallery': '作品', 'nav.install': '安装',
   'hero.eyebrow': '-anything 系列 · 开源',
   'hero.title': '把任何东西，画成一张图。',
-  'hero.lede': '五个 Agent Skill，支持 <b>Claude Code</b>、<b>Codex</b>、<b>Cursor</b>、<b>Gemini CLI</b> 和 <b>OpenCode</b>。AI 写一个很短的文本文件，不依赖任何库的渲染器把它画成 SVG、可交互的 HTML 或 PNG。手边没有 AI？在免费的在线编辑器里直接写也行。',
-  'chip.metro': '地铁线路图', 'chip.periodic': '元素周期表', 'chip.iceberg': '冰山图', 'chip.tierlist': '排行榜', 'chip.alignment': '阵营九宫格',
+  'hero.lede': '六个 Agent Skill，支持 <b>Claude Code</b>、<b>Codex</b>、<b>Cursor</b>、<b>Gemini CLI</b> 和 <b>OpenCode</b>。AI 写一个很短的文本文件，不依赖任何库的渲染器把它画成 SVG、可交互的 HTML 或 PNG。手边没有 AI？在免费的在线编辑器里直接写也行。',
+  'chip.metro': '地铁线路图', 'chip.periodic': '元素周期表', 'chip.iceberg': '冰山图', 'chip.tierlist': '排行榜', 'chip.alignment': '阵营九宫格', 'chip.radar': '技术雷达',
   'metro.kind': '地铁线路图生成器',
   'metro.desc': '学习路线、代码库、系统架构、产品路线图、历史和故事，都能画成地铁线路图。线路是主线，站点是步骤，换乘站是几条主线交汇的地方。',
   'metro.cap': '西游记 · 取经线路图：每个人物一条线，相遇的地方就是换乘站。',
@@ -373,6 +403,10 @@ const I18N = { zh: {
   'alignment.desc': '从守序善良到混乱邪恶，也可以自定义坐标轴。AI 先说清在这个话题里守序和混乱、善良和邪恶是什么意思，再给每一格挑一个最贴切的，写上理由和出处。不服的人把一格拖到另一格上互换，再把链接发回去。',
   'alignment.cap': '原著《西游记》阵营九宫格：从唐僧到六耳猕猴，每一格都注明第几回。',
   'alignment.read': '换一换试试',
+  'radar.kind': '技术雷达生成器',
+  'radar.desc': '采纳、试验、评估、暂缓，象限自己定。AI 先说清这是谁的雷达，查遍官方文档和仓库，把每个工具、技术和做法放进一个环，写上理由和出处。不服的人把圆点拖到别的环，再把链接发回去。',
+  'radar.cap': 'AI 编程技术雷达：30 个智能体、编辑器、基础组件和做法，每一项都有出处。',
+  'radar.read': '拖一个试试',
   'open': '打开在线编辑器', 'star': '在 GitHub 上 Star', 'copy': '复制', 'copied': '已复制',
   'gallery.title': '作品',
   'gallery.sub': '下面每一张图都来自一个很短的文本文件，大多是 AI 写的。点开看大图。',
@@ -382,10 +416,10 @@ const I18N = { zh: {
   'install.anyp': 'Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等，用 skills CLI 安装：',
   'install.cc': 'Claude Code 插件',
   'install.ccp': '先添加插件市场，再安装插件：',
-  'install.ask': '然后直接说：<q>把 AI 的历史画成地铁图</q>、<q>做一张咖啡元素周期表</q>、<q>做一张大模型冷知识冰山图</q>、<q>西游记妖怪从夯到拉</q>、<q>西游记阵营九宫格</q>。',
+  'install.ask': '然后直接说：<q>把 AI 的历史画成地铁图</q>、<q>做一张咖啡元素周期表</q>、<q>做一张大模型冷知识冰山图</q>、<q>西游记妖怪从夯到拉</q>、<q>西游记阵营九宫格</q>、<q>给 AI 编程工具做一张技术雷达</q>。',
   'map.title': '这个系列本身，也是一张地铁图',
   'map.sub': '还有一条线正在建设中。',
-  'map.cap': '24 行文本，用 metro-anything 画成。',
+  'map.cap': '26 行文本，用 metro-anything 画成。',
   'foot.license': 'MIT 协议开源。用 Claude Code 制作。',
 } };
 
@@ -414,7 +448,8 @@ function buildWall() {
     a.className = `tile${/\.zh$|xiyouji/.test(name) ? ' zh' : ''}`;
     a.style.setProperty('--r', (w / h).toFixed(3));
     a.style.setProperty('--c', `var(--${tool})`);
-    a.href = tool === 'iceberg' || tool === 'tierlist' || tool === 'alignment' ? `${SITE}${tool}-anything/examples/${name}.html` : `${SITE}${tool}-anything/examples/${name}.png`;
+    const repo = REPO[tool] || `${tool}-anything`;
+    a.href = PAGES.has(tool) ? `${SITE}${repo}/examples/${name}.html` : `${SITE}${repo}/examples/${name}.png`;
     const img = document.createElement('img');
     img.src = `img/g-${tool}-${name}.webp`; img.width = w; img.height = h; img.loading = 'lazy'; img.alt = title;
     const cap = document.createElement('span');

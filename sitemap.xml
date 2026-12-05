@@ -90,4 +90,27 @@
     <loc>https://zszdsze.github.io/alignment-chart-anything/examples/ai-agent.html</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
+  <url>
+    <loc>https://zszdsze.github.io/tech-radar-anything/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zszdsze.github.io/tech-radar-anything/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/tech-radar-anything/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zszdsze.github.io/tech-radar-anything/"/>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/tech-radar-anything/examples/ai-coding.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/tech-radar-anything/examples/ai-coding.zh.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/tech-radar-anything/examples/llm-apps.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/tech-radar-anything/examples/learn-llms.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
 </urlset>
