@@ -33,6 +33,7 @@ Install any of them with `npx skills add zszdsze/<name>`, or in Claude Code with
 - [原著《西游记》阵营九宫格](https://zszdsze.github.io/alignment-chart-anything/examples/xiyouji.html)
 - [The AI Coding Radar, drag a blip to another ring](https://zszdsze.github.io/tech-radar-anything/examples/ai-coding.html)
 - [AI 编程技术雷达](https://zszdsze.github.io/tech-radar-anything/examples/ai-coding.zh.html)
+- [The AI Agent Frameworks Radar: LangGraph, Pydantic AI, OpenAI Agents SDK, MCP and more, December 2026](https://zszdsze.github.io/tech-radar-anything/examples/ai-agents.html)
 
 ## Optional
 
