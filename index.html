@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The -anything series · AI agent skills that turn anything into a subway map, periodic table or iceberg chart</title>
-<meta name="description" content="Free, open-source agent skills for Claude Code, Codex, Cursor and Gemini CLI. Your AI agent writes a short text file and a zero-dependency renderer draws it as a subway map, a periodic table or an iceberg chart. Each one also has a free playground in the browser.">
+<title>The -anything series · AI agent skills that turn anything into a subway map, periodic table, iceberg chart or tier list</title>
+<meta name="description" content="Free, open-source agent skills for Claude Code, Codex, Cursor and Gemini CLI. Your AI agent writes a short text file and a zero-dependency renderer draws it as a subway map, a periodic table, an iceberg chart or a tier list. Each one also has a free playground in the browser.">
 <link rel="canonical" href="https://zszdsze.github.io/">
 <link rel="alternate" hreflang="en" href="https://zszdsze.github.io/?lang=en">
 <link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/?lang=zh">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zszdsze.github.io/">
 <meta property="og:title" content="The -anything series: turn anything into a picture">
-<meta property="og:description" content="Open-source agent skills that draw subway maps, periodic tables and iceberg charts of anything.">
+<meta property="og:description" content="Open-source agent skills that draw subway maps, periodic tables, iceberg charts and tier lists of anything.">
 <meta property="og:image" content="https://zszdsze.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,18 +27,19 @@
   "name": "The -anything series",
   "url": "https://zszdsze.github.io/",
   "inLanguage": ["en", "zh-Hans"],
-  "description": "Open-source agent skills that turn anything into a subway map, a periodic table or an iceberg chart.",
+  "description": "Open-source agent skills that turn anything into a subway map, a periodic table, an iceberg chart or a tier list.",
   "hasPart": [
     { "@type": "SoftwareApplication", "name": "metro-anything", "alternateName": "Subway map maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/metro-anything/", "sameAs": "https://github.com/zszdsze/metro-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into a subway map: learning paths, architectures, roadmaps, histories and stories." },
     { "@type": "SoftwareApplication", "name": "periodic-anything", "alternateName": "Periodic table generator", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/periodic-anything/", "sameAs": "https://github.com/zszdsze/periodic-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into a periodic table: the building blocks of any topic as a classic periodic-table poster." },
-    { "@type": "SoftwareApplication", "name": "iceberg-anything", "alternateName": "Iceberg chart maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/iceberg-anything/", "sameAs": "https://github.com/zszdsze/iceberg-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into an iceberg chart: from what everyone knows to what almost nobody does." }
+    { "@type": "SoftwareApplication", "name": "iceberg-anything", "alternateName": "Iceberg chart maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/iceberg-anything/", "sameAs": "https://github.com/zszdsze/iceberg-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into an iceberg chart: from what everyone knows to what almost nobody does." },
+    { "@type": "SoftwareApplication", "name": "tierlist-anything", "alternateName": "Tier list maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/tierlist-anything/", "sameAs": "https://github.com/zszdsze/tierlist-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into a tier list: ranked from S to D with a reason for every pick, and tiles readers can drag to re-rank." }
   ]
 }
 </script>
 <style>
 :root {
   --bg: #ffffff; --panel: #f6f7f9; --ink: #1b1b1f; --muted: #6f7079; --line: #e3e5ea; --accent: #2f6fdb; --code: #f3f4f6;
-  --metro: #e5484d; --periodic: #3e63dd; --iceberg: #12a594;
+  --metro: #e5484d; --periodic: #3e63dd; --iceberg: #12a594; --tierlist: #f08c00;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   color-scheme: light dark;
@@ -148,11 +149,12 @@ footer a { color: var(--muted); }
   <div class="wrap hero">
     <div class="eyebrow" data-i18n="hero.eyebrow">The -anything series · open source</div>
     <h1 data-i18n="hero.title">Turn anything into a picture.</h1>
-    <p class="lede" data-i18n-html="hero.lede">Three agent skills for <b>Claude Code</b>, <b>Codex</b>, <b>Cursor</b>, <b>Gemini CLI</b> and <b>OpenCode</b>. Your agent writes a short text file; a renderer with no dependencies draws it as SVG, interactive HTML or PNG. No agent at hand? Type in the free playground instead.</p>
+    <p class="lede" data-i18n-html="hero.lede">Four agent skills for <b>Claude Code</b>, <b>Codex</b>, <b>Cursor</b>, <b>Gemini CLI</b> and <b>OpenCode</b>. Your agent writes a short text file; a renderer with no dependencies draws it as SVG, interactive HTML or PNG. No agent at hand? Type in the free playground instead.</p>
     <div class="lines">
       <a class="line" href="#metro" style="--c:var(--metro)"><i></i>metro-anything <span data-i18n="chip.metro">subway maps</span></a>
       <a class="line" href="#periodic" style="--c:var(--periodic)"><i></i>periodic-anything <span data-i18n="chip.periodic">periodic tables</span></a>
       <a class="line" href="#iceberg" style="--c:var(--iceberg)"><i></i>iceberg-anything <span data-i18n="chip.iceberg">iceberg charts</span></a>
+      <a class="line" href="#tierlist" style="--c:var(--tierlist)"><i></i>tierlist-anything <span data-i18n="chip.tierlist">tier lists</span></a>
     </div>
   </div>
 
@@ -208,6 +210,24 @@ footer a { color: var(--muted); }
         <figcaption data-i18n="iceberg.cap">The LLM Iceberg: 44 items in 6 tiers, each one explained.</figcaption>
       </figure>
     </article>
+
+    <article class="tool flip" id="tierlist" style="--c:var(--tierlist)">
+      <div class="text">
+        <div class="kind"><i></i><span data-i18n="tierlist.kind">Tier list maker</span></div>
+        <h3>tierlist-anything</h3>
+        <p data-i18n="tierlist.desc">Ranked from S to D, or from 夯 to 拉. The agent says what it ranks by, researches every item and gives each placement a one-sentence reason. Readers who disagree drag the tiles into their own order and send it back as a link.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://zszdsze.github.io/tierlist-anything/" data-lang-href><span data-i18n="open">Open the playground</span> →</a>
+          <a class="btn" href="https://github.com/zszdsze/tierlist-anything">★ <span data-i18n="star">Star on GitHub</span></a>
+          <a class="btn" href="https://zszdsze.github.io/tierlist-anything/examples/claude-code.html" data-zh-href="https://zszdsze.github.io/tierlist-anything/examples/xiyouji.html" data-i18n="tierlist.read">Re-rank one</a>
+        </div>
+        <div class="cmd"><code>npx skills add zszdsze/tierlist-anything</code><button class="copy" type="button" data-i18n="copy">Copy</button></div>
+      </div>
+      <figure style="margin:0">
+        <a class="shot" href="https://zszdsze.github.io/tierlist-anything/examples/claude-code.html" data-zh-href="https://zszdsze.github.io/tierlist-anything/examples/xiyouji.html"><img src="img/card-tierlist.webp" data-zh-src="img/card-tierlist-zh.webp" width="1200" height="771" alt="The Claude Code Features Tier List, drawn by tierlist-anything" data-zh-alt="原著《西游记》妖怪从夯到拉，用 tierlist-anything 画成"></a>
+        <figcaption data-i18n="tierlist.cap">The Claude Code Features Tier List: 35 features, each with its reason. Drag a tile to disagree.</figcaption>
+      </figure>
+    </article>
   </div>
 
   <section id="gallery">
@@ -221,14 +241,15 @@ footer a { color: var(--muted); }
   <section id="install">
     <div class="wrap">
       <h2 data-i18n="install.title">Install</h2>
-      <p class="sub" data-i18n="install.sub">Each skill is a folder of instructions plus a renderer that needs only Node 18 or later; PNG export also uses a Chrome, Edge or Brave you already have. Install one, or all three.</p>
+      <p class="sub" data-i18n="install.sub">Each skill is a folder of instructions plus a renderer that needs only Node 18 or later; PNG export also uses a Chrome, Edge or Brave you already have. Install one, or all four.</p>
       <div class="install">
         <div class="box">
           <h3><span data-i18n="install.any">Any agent</span><button class="copy" type="button" data-i18n="copy">Copy</button></h3>
           <p data-i18n="install.anyp">Claude Code, Codex, Cursor, Gemini CLI, OpenCode and others, with the skills CLI:</p>
           <pre><code>npx skills add zszdsze/metro-anything
 npx skills add zszdsze/periodic-anything
-npx skills add zszdsze/iceberg-anything</code></pre>
+npx skills add zszdsze/iceberg-anything
+npx skills add zszdsze/tierlist-anything</code></pre>
         </div>
         <div class="box">
           <h3><span data-i18n="install.cc">Claude Code plugins</span><button class="copy" type="button" data-i18n="copy">Copy</button></h3>
@@ -238,10 +259,12 @@ claude plugin install metro@metro-anything
 claude plugin marketplace add zszdsze/periodic-anything
 claude plugin install periodic@periodic-anything
 claude plugin marketplace add zszdsze/iceberg-anything
-claude plugin install iceberg@iceberg-anything</code></pre>
+claude plugin install iceberg@iceberg-anything
+claude plugin marketplace add zszdsze/tierlist-anything
+claude plugin install tierlist@tierlist-anything</code></pre>
         </div>
       </div>
-      <p class="ask" data-i18n-html="install.ask">Then just ask: <q>Draw the history of AI as a subway map</q>, <q>Make a periodic table of coffee</q>, <q>Make an iceberg of things people don't know about LLMs</q>.</p>
+      <p class="ask" data-i18n-html="install.ask">Then just ask: <q>Draw the history of AI as a subway map</q>, <q>Make a periodic table of coffee</q>, <q>Make an iceberg of things people don't know about LLMs</q>, <q>Rank the vector databases as a tier list</q>.</p>
     </div>
   </section>
 
@@ -252,9 +275,9 @@ claude plugin install iceberg@iceberg-anything</code></pre>
       <figure style="margin:0">
         <a href="https://github.com/zszdsze"><picture>
           <source srcset="img/map-dark.webp" media="(prefers-color-scheme: dark)">
-          <img src="img/map.webp" width="1800" height="595" loading="lazy" alt="A subway map of the -anything series: metro-anything, periodic-anything and iceberg-anything as interchange stations">
+          <img src="img/map.webp" width="1800" height="506" loading="lazy" alt="A subway map of the -anything series: metro-anything, periodic-anything, iceberg-anything and tierlist-anything as interchange stations">
         </picture></a>
-        <figcaption data-i18n="map.cap">20 lines of text, drawn by metro-anything.</figcaption>
+        <figcaption data-i18n="map.cap">22 lines of text, drawn by metro-anything.</figcaption>
       </figure>
     </div>
   </section>
@@ -263,14 +286,14 @@ claude plugin install iceberg@iceberg-anything</code></pre>
 <footer>
   <div class="wrap">
     <span data-i18n="foot.license">Open source under the MIT license. Built with Claude Code.</span>
-    <span><a href="https://github.com/zszdsze/metro-anything">metro-anything</a> · <a href="https://github.com/zszdsze/periodic-anything">periodic-anything</a> · <a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a> · <a href="https://github.com/zszdsze">github.com/zszdsze</a></span>
+    <span><a href="https://github.com/zszdsze/metro-anything">metro-anything</a> · <a href="https://github.com/zszdsze/periodic-anything">periodic-anything</a> · <a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a> · <a href="https://github.com/zszdsze/tierlist-anything">tierlist-anything</a> · <a href="https://github.com/zszdsze">github.com/zszdsze</a></span>
   </div>
 </footer>
 <div class="toast" id="toast"></div>
 
 <script>
 const SITE = 'https://zszdsze.github.io/';
-// [tool, image name, title, width, height, link] — links go to the full-size image, or for icebergs to the explained page
+// [tool, image name, title, width, height] — links go to the full-size image; icebergs to the explained page, tier lists to the page you can re-rank
 const GALLERY = [
   ['metro', 'claude-code', 'The Claude Code Metro', 651, 440],
   ['metro', 'ai-history', 'The AI Metro', 1131, 440],
@@ -289,17 +312,21 @@ const GALLERY = [
   ['iceberg', 'claude-code', 'The Claude Code Iceberg', 452, 440],
   ['iceberg', 'xiyouji', '西游记冷知识冰山', 525, 440],
   ['iceberg', 'llm.zh', '大模型冰山', 536, 440],
+  ['tierlist', 'claude-code', 'The Claude Code Features Tier List', 685, 440],
+  ['tierlist', 'ai-papers', 'The AI Papers Tier List', 735, 440],
+  ['tierlist', 'xiyouji', '西游记妖怪 从夯到拉', 622, 440],
+  ['tierlist', 'breakfast', 'The Breakfast Tier List', 622, 440],
 ];
-const KIND = { en: { metro: 'subway map', periodic: 'periodic table', iceberg: 'iceberg' }, zh: { metro: '地铁图', periodic: '元素周期表', iceberg: '冰山图' } };
+const KIND = { en: { metro: 'subway map', periodic: 'periodic table', iceberg: 'iceberg', tierlist: 'tier list' }, zh: { metro: '地铁图', periodic: '元素周期表', iceberg: '冰山图', tierlist: '排行榜' } };
 
 const I18N = { zh: {
-  'meta.title': '-anything 系列 · 把任何东西画成地铁图、元素周期表、冰山图的 AI Agent Skills',
-  'meta.desc': '免费开源的 Agent Skills，支持 Claude Code、Codex、Cursor、Gemini CLI。AI 写一个很短的文本文件，零依赖的渲染器把它画成地铁线路图、元素周期表或冰山图。每个工具都有免费的在线编辑器。',
+  'meta.title': '-anything 系列 · 把任何东西画成地铁图、元素周期表、冰山图、排行榜的 AI Agent Skills',
+  'meta.desc': '免费开源的 Agent Skills，支持 Claude Code、Codex、Cursor、Gemini CLI。AI 写一个很短的文本文件，零依赖的渲染器把它画成地铁线路图、元素周期表、冰山图或排行榜。每个工具都有免费的在线编辑器。',
   'nav.tools': '工具', 'nav.gallery': '作品', 'nav.install': '安装',
   'hero.eyebrow': '-anything 系列 · 开源',
   'hero.title': '把任何东西，画成一张图。',
-  'hero.lede': '三个 Agent Skill，支持 <b>Claude Code</b>、<b>Codex</b>、<b>Cursor</b>、<b>Gemini CLI</b> 和 <b>OpenCode</b>。AI 写一个很短的文本文件，不依赖任何库的渲染器把它画成 SVG、可交互的 HTML 或 PNG。手边没有 AI？在免费的在线编辑器里直接写也行。',
-  'chip.metro': '地铁线路图', 'chip.periodic': '元素周期表', 'chip.iceberg': '冰山图',
+  'hero.lede': '四个 Agent Skill，支持 <b>Claude Code</b>、<b>Codex</b>、<b>Cursor</b>、<b>Gemini CLI</b> 和 <b>OpenCode</b>。AI 写一个很短的文本文件，不依赖任何库的渲染器把它画成 SVG、可交互的 HTML 或 PNG。手边没有 AI？在免费的在线编辑器里直接写也行。',
+  'chip.metro': '地铁线路图', 'chip.periodic': '元素周期表', 'chip.iceberg': '冰山图', 'chip.tierlist': '排行榜',
   'metro.kind': '地铁线路图生成器',
   'metro.desc': '学习路线、代码库、系统架构、产品路线图、历史和故事，都能画成地铁线路图。线路是主线，站点是步骤，换乘站是几条主线交汇的地方。',
   'metro.cap': '西游记 · 取经线路图：每个人物一条线，相遇的地方就是换乘站。',
@@ -310,19 +337,23 @@ const I18N = { zh: {
   'iceberg.desc': '从人人都知道，到几乎没人知道。AI 调研一个话题，按知道的人有多少给冷知识分层，每一条都附上出处，还能把每一条的解释印在冰山下面。',
   'iceberg.cap': '西游记冷知识冰山：59 条，每一条都对过百回本原文。',
   'iceberg.read': '看一张带解释的',
+  'tierlist.kind': '排行榜生成器',
+  'tierlist.desc': '从 S 排到 D，或者从夯排到拉。AI 先说清按什么排，逐个调研，给每一个位置写一句理由。不服的人可以直接拖格子改排名，再把链接发回去。',
+  'tierlist.cap': '西游记妖怪从夯到拉：28 个妖怪按离吃到唐僧肉有多近排，每一个都注明第几回。',
+  'tierlist.read': '拖一张试试',
   'open': '打开在线编辑器', 'star': '在 GitHub 上 Star', 'copy': '复制', 'copied': '已复制',
   'gallery.title': '作品',
   'gallery.sub': '下面每一张图都来自一个很短的文本文件，大多是 AI 写的。点开看大图。',
   'install.title': '安装',
-  'install.sub': '每个 Skill 是一个说明文件夹加一个渲染器，只需要 Node 18 以上；导出 PNG 时会用到电脑上已有的 Chrome、Edge 或 Brave。装一个，或者三个都装。',
+  'install.sub': '每个 Skill 是一个说明文件夹加一个渲染器，只需要 Node 18 以上；导出 PNG 时会用到电脑上已有的 Chrome、Edge 或 Brave。装一个，或者四个都装。',
   'install.any': '任何 Agent',
   'install.anyp': 'Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等，用 skills CLI 安装：',
   'install.cc': 'Claude Code 插件',
   'install.ccp': '先添加插件市场，再安装插件：',
-  'install.ask': '然后直接说：<q>把 AI 的历史画成地铁图</q>、<q>做一张咖啡元素周期表</q>、<q>做一张大模型冷知识冰山图</q>。',
+  'install.ask': '然后直接说：<q>把 AI 的历史画成地铁图</q>、<q>做一张咖啡元素周期表</q>、<q>做一张大模型冷知识冰山图</q>、<q>西游记妖怪从夯到拉</q>。',
   'map.title': '这个系列本身，也是一张地铁图',
   'map.sub': '还有一条线正在建设中。',
-  'map.cap': '20 行文本，用 metro-anything 画成。',
+  'map.cap': '22 行文本，用 metro-anything 画成。',
   'foot.license': 'MIT 协议开源。用 Claude Code 制作。',
 } };
 
@@ -351,7 +382,7 @@ function buildWall() {
     a.className = `tile${/\.zh$|xiyouji/.test(name) ? ' zh' : ''}`;
     a.style.setProperty('--r', (w / h).toFixed(3));
     a.style.setProperty('--c', `var(--${tool})`);
-    a.href = tool === 'iceberg' ? `${SITE}iceberg-anything/examples/${name}.html` : `${SITE}${tool}-anything/examples/${name}.png`;
+    a.href = tool === 'iceberg' || tool === 'tierlist' ? `${SITE}${tool}-anything/examples/${name}.html` : `${SITE}${tool}-anything/examples/${name}.png`;
     const img = document.createElement('img');
     img.src = `img/g-${tool}-${name}.webp`; img.width = w; img.height = h; img.loading = 'lazy'; img.alt = title;
     const cap = document.createElement('span');
