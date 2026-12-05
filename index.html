@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The -anything series · AI agent skills that turn anything into a subway map, periodic table or iceberg chart</title>
+<meta name="description" content="Free, open-source agent skills for Claude Code, Codex, Cursor and Gemini CLI. Your AI agent writes a short text file and a zero-dependency renderer draws it as a subway map, a periodic table or an iceberg chart. Each one also has a free playground in the browser.">
+<link rel="canonical" href="https://zszdsze.github.io/">
+<link rel="alternate" hreflang="en" href="https://zszdsze.github.io/?lang=en">
+<link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/?lang=zh">
+<link rel="alternate" hreflang="x-default" href="https://zszdsze.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zszdsze.github.io/">
+<meta property="og:title" content="The -anything series: turn anything into a picture">
+<meta property="og:description" content="Open-source agent skills that draw subway maps, periodic tables and iceberg charts of anything.">
+<meta property="og:image" content="https://zszdsze.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M4 16h24' stroke='%23e5484d'/%3E%3Cpath d='M7 25L25 7' stroke='%233e63dd'/%3E%3Cpath d='M7 7l18 18' stroke='%2312a594'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='6.5' fill='%23fff' stroke='%231b1b1f' stroke-width='3'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "The -anything series",
+  "url": "https://zszdsze.github.io/",
+  "inLanguage": ["en", "zh-Hans"],
+  "description": "Open-source agent skills that turn anything into a subway map, a periodic table or an iceberg chart.",
+  "hasPart": [
+    { "@type": "SoftwareApplication", "name": "metro-anything", "alternateName": "Subway map maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/metro-anything/", "sameAs": "https://github.com/zszdsze/metro-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into a subway map: learning paths, architectures, roadmaps, histories and stories." },
+    { "@type": "SoftwareApplication", "name": "periodic-anything", "alternateName": "Periodic table generator", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/periodic-anything/", "sameAs": "https://github.com/zszdsze/periodic-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into a periodic table: the building blocks of any topic as a classic periodic-table poster." },
+    { "@type": "SoftwareApplication", "name": "iceberg-anything", "alternateName": "Iceberg chart maker", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "url": "https://zszdsze.github.io/iceberg-anything/", "sameAs": "https://github.com/zszdsze/iceberg-anything", "license": "https://opensource.org/licenses/MIT", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": "Turn anything into an iceberg chart: from what everyone knows to what almost nobody does." }
+  ]
+}
+</script>
+<style>
+:root {
+  --bg: #ffffff; --panel: #f6f7f9; --ink: #1b1b1f; --muted: #6f7079; --line: #e3e5ea; --accent: #2f6fdb; --code: #f3f4f6;
+  --metro: #e5484d; --periodic: #3e63dd; --iceberg: #12a594;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0d1117; --panel: #151b23; --ink: #e8ecf1; --muted: #8b95a1; --line: #262d36; --accent: #5aa2ff; --code: #1b222b; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+header { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; gap: 20px; height: 58px; }
+.brand { display: flex; align-items: center; gap: 9px; font-weight: 750; letter-spacing: -.01em; text-decoration: none; }
+.brand svg { width: 24px; height: 24px; }
+nav { display: flex; gap: 18px; margin-left: auto; font-size: 15px; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--ink); }
+.btn { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 10px; padding: 9px 14px; font: 600 14px/1 var(--font); cursor: pointer; text-decoration: none; white-space: nowrap; }
+.btn:hover { border-color: var(--muted); }
+.btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.btn.small { padding: 7px 11px; font-size: 13px; }
+@media (max-width: 640px) { nav a.opt { display: none; } }
+
+.hero { padding-top: 84px; padding-bottom: 40px; }
+@media (max-width: 640px) { .hero { padding-top: 48px; } }
+.eyebrow { font-size: 14px; font-weight: 650; letter-spacing: .04em; color: var(--muted); text-transform: uppercase; }
+h1 { font-size: clamp(40px, 7vw, 76px); line-height: 1.04; letter-spacing: -.035em; margin: 14px 0 22px; font-weight: 800; }
+.lede { font-size: clamp(18px, 2.1vw, 21px); color: var(--muted); max-width: 760px; margin: 0; }
+.lede b { color: var(--ink); font-weight: 600; }
+.lines { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.line { display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px 9px 10px; border-radius: 999px; border: 1px solid var(--line); text-decoration: none; font-weight: 600; font-size: 15px; }
+.line:hover { border-color: var(--c); }
+.line i { width: 22px; height: 22px; border-radius: 50%; background: var(--bg); border: 5px solid var(--c); }
+.line span { color: var(--muted); font-weight: 500; }
+
+section { padding: 56px 0; }
+h2 { font-size: clamp(28px, 3.6vw, 40px); letter-spacing: -.025em; line-height: 1.15; margin: 0 0 10px; }
+.sub { color: var(--muted); margin: 0 0 32px; max-width: 760px; }
+
+.tool { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: center; padding: 44px 0; border-top: 1px solid var(--line); }
+.tool:first-of-type { border-top: 0; }
+.tool.flip .text { order: 2; }
+.tool > *, .install > * { min-width: 0; }
+.tool .kind { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 650; color: var(--c); letter-spacing: .02em; }
+.tool .kind i { width: 30px; height: 6px; border-radius: 3px; background: var(--c); }
+.tool h3 { font-size: clamp(28px, 3.2vw, 36px); letter-spacing: -.02em; margin: 10px 0 12px; line-height: 1.1; }
+.tool p { color: var(--muted); margin: 0 0 22px; }
+.tool .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.tool .shot { display: block; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--panel); box-shadow: 0 10px 30px -18px rgba(0,0,0,.35); transition: transform .2s; }
+.tool .shot:hover { transform: translateY(-2px); }
+.tool .shot img { display: block; width: 100%; height: auto; max-height: 560px; object-fit: contain; }
+.tool figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
+.cmd { display: flex; align-items: center; gap: 8px; background: var(--code); border: 1px solid var(--line); border-radius: 10px; padding: 6px 6px 6px 14px; font: 14px/1.4 var(--mono); max-width: 460px; }
+.cmd code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; }
+.cmd code::before { content: "$ "; color: var(--muted); }
+.copy { border: 1px solid var(--line); background: var(--bg); color: var(--muted); border-radius: 7px; padding: 5px 9px; font: 600 12px var(--font); cursor: pointer; }
+.copy:hover { color: var(--ink); }
+@media (max-width: 860px) { .tool { grid-template-columns: 1fr; gap: 26px; } .tool.flip .text { order: 0; } }
+
+.wall { display: flex; flex-wrap: wrap; gap: 14px; }
+.wall::after { content: ""; flex-grow: 1000; }
+.tile { flex: var(--r) 1 calc(var(--r) * 150px); text-decoration: none; min-width: 0; }
+.tile img { display: block; width: 100%; height: auto; aspect-ratio: var(--r); object-fit: cover; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); transition: transform .2s; }
+.tile:hover img { transform: translateY(-2px); }
+.tile span { display: flex; gap: 7px; align-items: baseline; margin-top: 7px; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; }
+.tile span i { flex: none; width: 10px; height: 10px; border-radius: 50%; border: 3px solid var(--c); align-self: center; }
+.tile span b { font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+html[lang="zh-CN"] .tile.zh { order: -1; }
+
+.install { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.box { border: 1px solid var(--line); border-radius: 14px; padding: 22px; background: var(--panel); }
+.box h3 { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 4px; font-size: 18px; }
+.box p { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+.box pre { position: relative; margin: 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; font: 13.5px/1.75 var(--mono); overflow-x: auto; }
+.ask { margin-top: 22px; color: var(--muted); }
+.ask q { color: var(--ink); quotes: "“" "”"; }
+@media (max-width: 860px) { .install { grid-template-columns: 1fr; } }
+
+.map img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; }
+.map figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
+
+footer { border-top: 1px solid var(--line); padding: 34px 0 48px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; }
+footer a { color: var(--muted); }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 9px 14px; border-radius: 9px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.toast.on { opacity: 1; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><g stroke-width="5" stroke-linecap="round"><path d="M4 16h24" stroke="#e5484d"/><path d="M7 25L25 7" stroke="#3e63dd"/><path d="M7 7l18 18" stroke="#12a594"/></g><circle cx="16" cy="16" r="6.5" fill="#fff" stroke="#1b1b1f" stroke-width="3"/></svg>zszdsze</a>
+    <nav>
+      <a class="opt" href="#tools" data-i18n="nav.tools">Tools</a>
+      <a class="opt" href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a class="opt" href="#install" data-i18n="nav.install">Install</a>
+      <a href="https://github.com/zszdsze">GitHub</a>
+    </nav>
+    <button class="btn small" id="lang" type="button">中文</button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="eyebrow" data-i18n="hero.eyebrow">The -anything series · open source</div>
+    <h1 data-i18n="hero.title">Turn anything into a picture.</h1>
+    <p class="lede" data-i18n-html="hero.lede">Three agent skills for <b>Claude Code</b>, <b>Codex</b>, <b>Cursor</b>, <b>Gemini CLI</b> and <b>OpenCode</b>. Your agent writes a short text file; a renderer with no dependencies draws it as SVG, interactive HTML or PNG. No agent at hand? Type in the free playground instead.</p>
+    <div class="lines">
+      <a class="line" href="#metro" style="--c:var(--metro)"><i></i>metro-anything <span data-i18n="chip.metro">subway maps</span></a>
+      <a class="line" href="#periodic" style="--c:var(--periodic)"><i></i>periodic-anything <span data-i18n="chip.periodic">periodic tables</span></a>
+      <a class="line" href="#iceberg" style="--c:var(--iceberg)"><i></i>iceberg-anything <span data-i18n="chip.iceberg">iceberg charts</span></a>
+    </div>
+  </div>
+
+  <div class="wrap" id="tools">
+    <article class="tool" id="metro" style="--c:var(--metro)">
+      <div class="text">
+        <div class="kind"><i></i><span data-i18n="metro.kind">Subway map maker</span></div>
+        <h3>metro-anything</h3>
+        <p data-i18n="metro.desc">Learning paths, codebases, architectures, roadmaps, histories and stories, drawn as transit maps. Lines are the threads, stations are the steps, and interchanges are where the threads meet.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://zszdsze.github.io/metro-anything/" data-lang-href><span data-i18n="open">Open the playground</span> →</a>
+          <a class="btn" href="https://github.com/zszdsze/metro-anything">★ <span data-i18n="star">Star on GitHub</span></a>
+        </div>
+        <div class="cmd"><code>npx skills add zszdsze/metro-anything</code><button class="copy" type="button" data-i18n="copy">Copy</button></div>
+      </div>
+      <figure style="margin:0">
+        <a class="shot" href="https://zszdsze.github.io/metro-anything/" data-lang-href><img src="img/card-metro.webp" data-zh-src="img/card-metro-zh.webp" width="1200" height="811" alt="The Claude Code Metro, a subway map drawn by metro-anything" data-zh-alt="西游记 · 取经线路图，用 metro-anything 画成"></a>
+        <figcaption data-i18n="metro.cap">The Claude Code Metro: drawn by an agent, then checked against the CLI help and the docs.</figcaption>
+      </figure>
+    </article>
+
+    <article class="tool flip" id="periodic" style="--c:var(--periodic)">
+      <div class="text">
+        <div class="kind"><i></i><span data-i18n="periodic.kind">Periodic table generator</span></div>
+        <h3>periodic-anything</h3>
+        <p data-i18n="periodic.desc">The building blocks of any field (its concepts, tools, people or characters) sorted into groups and laid out as a classic periodic-table poster. The layout adapts to however many elements there are.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://zszdsze.github.io/periodic-anything/" data-lang-href><span data-i18n="open">Open the playground</span> →</a>
+          <a class="btn" href="https://github.com/zszdsze/periodic-anything">★ <span data-i18n="star">Star on GitHub</span></a>
+        </div>
+        <div class="cmd"><code>npx skills add zszdsze/periodic-anything</code><button class="copy" type="button" data-i18n="copy">Copy</button></div>
+      </div>
+      <figure style="margin:0">
+        <a class="shot" href="https://zszdsze.github.io/periodic-anything/" data-lang-href><img src="img/card-periodic.webp" data-zh-src="img/card-periodic-zh.webp" width="1200" height="633" alt="The Periodic Table of AI Agents, drawn by periodic-anything" data-zh-alt="西游记人物元素周期表，用 periodic-anything 画成"></a>
+        <figcaption data-i18n="periodic.cap">The Periodic Table of AI Agents.</figcaption>
+      </figure>
+    </article>
+
+    <article class="tool" id="iceberg" style="--c:var(--iceberg)">
+      <div class="text">
+        <div class="kind"><i></i><span data-i18n="iceberg.kind">Iceberg chart maker</span></div>
+        <h3>iceberg-anything</h3>
+        <p data-i18n="iceberg.desc">From what everyone knows to what almost nobody does. The agent researches a topic, sorts the facts by how few people know them, and gives a source for each one. Every item can be printed with its explanation underneath.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://zszdsze.github.io/iceberg-anything/" data-lang-href><span data-i18n="open">Open the playground</span> →</a>
+          <a class="btn" href="https://github.com/zszdsze/iceberg-anything">★ <span data-i18n="star">Star on GitHub</span></a>
+          <a class="btn" href="https://zszdsze.github.io/iceberg-anything/examples/llm.html" data-zh-href="https://zszdsze.github.io/iceberg-anything/examples/xiyouji.html" data-i18n="iceberg.read">Read one, explained</a>
+        </div>
+        <div class="cmd"><code>npx skills add zszdsze/iceberg-anything</code><button class="copy" type="button" data-i18n="copy">Copy</button></div>
+      </div>
+      <figure style="margin:0">
+        <a class="shot" href="https://zszdsze.github.io/iceberg-anything/examples/llm.html" data-zh-href="https://zszdsze.github.io/iceberg-anything/examples/xiyouji.html"><img src="img/card-iceberg.webp" data-zh-src="img/card-iceberg-zh.webp" width="1200" height="1006" alt="The LLM Iceberg, drawn by iceberg-anything" data-zh-alt="西游记冷知识冰山，用 iceberg-anything 画成"></a>
+        <figcaption data-i18n="iceberg.cap">The LLM Iceberg: 44 items in 6 tiers, each one explained.</figcaption>
+      </figure>
+    </article>
+  </div>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2 data-i18n="gallery.title">Gallery</h2>
+      <p class="sub" data-i18n="gallery.sub">Every picture here was drawn from a short text file, most of them written by an agent. Open one to see it full size.</p>
+      <div class="wall" id="wall"></div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <h2 data-i18n="install.title">Install</h2>
+      <p class="sub" data-i18n="install.sub">Each skill is a folder of instructions plus a renderer that needs only Node 18 or later; PNG export also uses a Chrome, Edge or Brave you already have. Install one, or all three.</p>
+      <div class="install">
+        <div class="box">
+          <h3><span data-i18n="install.any">Any agent</span><button class="copy" type="button" data-i18n="copy">Copy</button></h3>
+          <p data-i18n="install.anyp">Claude Code, Codex, Cursor, Gemini CLI, OpenCode and others, with the skills CLI:</p>
+          <pre><code>npx skills add zszdsze/metro-anything
+npx skills add zszdsze/periodic-anything
+npx skills add zszdsze/iceberg-anything</code></pre>
+        </div>
+        <div class="box">
+          <h3><span data-i18n="install.cc">Claude Code plugins</span><button class="copy" type="button" data-i18n="copy">Copy</button></h3>
+          <p data-i18n="install.ccp">Add each marketplace, then install its plugin:</p>
+          <pre><code>claude plugin marketplace add zszdsze/metro-anything
+claude plugin install metro@metro-anything
+claude plugin marketplace add zszdsze/periodic-anything
+claude plugin install periodic@periodic-anything
+claude plugin marketplace add zszdsze/iceberg-anything
+claude plugin install iceberg@iceberg-anything</code></pre>
+        </div>
+      </div>
+      <p class="ask" data-i18n-html="install.ask">Then just ask: <q>Draw the history of AI as a subway map</q>, <q>Make a periodic table of coffee</q>, <q>Make an iceberg of things people don't know about LLMs</q>.</p>
+    </div>
+  </section>
+
+  <section class="map">
+    <div class="wrap">
+      <h2 data-i18n="map.title">The series, as a subway map</h2>
+      <p class="sub" data-i18n="map.sub">One more line is under construction.</p>
+      <figure style="margin:0">
+        <a href="https://github.com/zszdsze"><picture>
+          <source srcset="img/map-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="img/map.webp" width="1800" height="595" loading="lazy" alt="A subway map of the -anything series: metro-anything, periodic-anything and iceberg-anything as interchange stations">
+        </picture></a>
+        <figcaption data-i18n="map.cap">23 lines of text, drawn by metro-anything.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-i18n="foot.license">Open source under the MIT license. Built with Claude Code.</span>
+    <span><a href="https://github.com/zszdsze/metro-anything">metro-anything</a> · <a href="https://github.com/zszdsze/periodic-anything">periodic-anything</a> · <a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a> · <a href="https://github.com/zszdsze">github.com/zszdsze</a></span>
+  </div>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const SITE = 'https://zszdsze.github.io/';
+// [tool, image name, title, width, height, link] — links go to the full-size image, or for icebergs to the explained page
+const GALLERY = [
+  ['metro', 'claude-code', 'The Claude Code Metro', 651, 440],
+  ['metro', 'ai-history', 'The AI Metro', 1131, 440],
+  ['metro', 'ai-agent', 'Anatomy of an AI Agent', 702, 440],
+  ['metro', 'internet', 'The History of the Internet', 1311, 440],
+  ['metro', 'llm-engineer', 'The LLM Engineer Metro', 1310, 440],
+  ['metro', 'how-metro-works', 'How a .metro File Becomes a Picture', 1259, 440],
+  ['metro', 'journey-to-the-west.zh', '西游记 · 取经线路图', 1328, 440],
+  ['metro', 'three-kingdoms.zh', '三国演义 · 地铁线路图', 1416, 440],
+  ['metro', 'llm-engineer.zh', '大模型工程师学习地铁图', 1130, 440],
+  ['periodic', 'ai-agents', 'The Periodic Table of AI Agents', 834, 440],
+  ['periodic', 'coffee', 'The Periodic Table of Coffee', 625, 440],
+  ['periodic', 'xiyouji', '西游记人物元素周期表', 699, 440],
+  ['periodic', 'ai-agents.zh', 'AI 智能体元素周期表', 834, 440],
+  ['iceberg', 'llm', 'The LLM Iceberg', 525, 440],
+  ['iceberg', 'claude-code', 'The Claude Code Iceberg', 452, 440],
+  ['iceberg', 'xiyouji', '西游记冷知识冰山', 525, 440],
+  ['iceberg', 'llm.zh', '大模型冰山', 536, 440],
+];
+const KIND = { en: { metro: 'subway map', periodic: 'periodic table', iceberg: 'iceberg' }, zh: { metro: '地铁图', periodic: '元素周期表', iceberg: '冰山图' } };
+
+const I18N = { zh: {
+  'meta.title': '-anything 系列 · 把任何东西画成地铁图、元素周期表、冰山图的 AI Agent Skills',
+  'meta.desc': '免费开源的 Agent Skills，支持 Claude Code、Codex、Cursor、Gemini CLI。AI 写一个很短的文本文件，零依赖的渲染器把它画成地铁线路图、元素周期表或冰山图。每个工具都有免费的在线编辑器。',
+  'nav.tools': '工具', 'nav.gallery': '作品', 'nav.install': '安装',
+  'hero.eyebrow': '-anything 系列 · 开源',
+  'hero.title': '把任何东西，画成一张图。',
+  'hero.lede': '三个 Agent Skill，支持 <b>Claude Code</b>、<b>Codex</b>、<b>Cursor</b>、<b>Gemini CLI</b> 和 <b>OpenCode</b>。AI 写一个很短的文本文件，不依赖任何库的渲染器把它画成 SVG、可交互的 HTML 或 PNG。手边没有 AI？在免费的在线编辑器里直接写也行。',
+  'chip.metro': '地铁线路图', 'chip.periodic': '元素周期表', 'chip.iceberg': '冰山图',
+  'metro.kind': '地铁线路图生成器',
+  'metro.desc': '学习路线、代码库、系统架构、产品路线图、历史和故事，都能画成地铁线路图。线路是主线，站点是步骤，换乘站是几条主线交汇的地方。',
+  'metro.cap': '西游记 · 取经线路图：每个人物一条线，相遇的地方就是换乘站。',
+  'periodic.kind': '元素周期表生成器',
+  'periodic.desc': '任何领域的基本组成（概念、工具、人物、角色）分好族，排成一张经典的元素周期表海报。元素有多少，版式就跟着调整。',
+  'periodic.cap': '西游记人物元素周期表：70 个人物分成 8 族，妖怪按有没有后台分。',
+  'iceberg.kind': '冰山图生成器',
+  'iceberg.desc': '从人人都知道，到几乎没人知道。AI 调研一个话题，按知道的人有多少给冷知识分层，每一条都附上出处，还能把每一条的解释印在冰山下面。',
+  'iceberg.cap': '西游记冷知识冰山：59 条，每一条都对过百回本原文。',
+  'iceberg.read': '看一张带解释的',
+  'open': '打开在线编辑器', 'star': '在 GitHub 上 Star', 'copy': '复制', 'copied': '已复制',
+  'gallery.title': '作品',
+  'gallery.sub': '下面每一张图都来自一个很短的文本文件，大多是 AI 写的。点开看大图。',
+  'install.title': '安装',
+  'install.sub': '每个 Skill 是一个说明文件夹加一个渲染器，只需要 Node 18 以上；导出 PNG 时会用到电脑上已有的 Chrome、Edge 或 Brave。装一个，或者三个都装。',
+  'install.any': '任何 Agent',
+  'install.anyp': 'Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等，用 skills CLI 安装：',
+  'install.cc': 'Claude Code 插件',
+  'install.ccp': '先添加插件市场，再安装插件：',
+  'install.ask': '然后直接说：<q>把 AI 的历史画成地铁图</q>、<q>做一张咖啡元素周期表</q>、<q>做一张大模型冷知识冰山图</q>。',
+  'map.title': '这个系列本身，也是一张地铁图',
+  'map.sub': '还有一条线正在建设中。',
+  'map.cap': '23 行文本，用 metro-anything 画成。',
+  'foot.license': 'MIT 协议开源。用 Claude Code 制作。',
+} };
+
+const $ = (id) => document.getElementById(id);
+const browserLang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+const urlLang = new URLSearchParams(location.search).get('lang');
+let lang = browserLang;
+try { lang = localStorage.getItem('anything-lang') || browserLang; } catch { /* storage unavailable */ }
+if (urlLang === 'zh' || urlLang === 'en') lang = urlLang;
+
+const metaDesc = document.querySelector('meta[name="description"]');
+const pageMeta = { title: document.title, desc: metaDesc.content };
+const originals = new Map();
+for (const el of document.querySelectorAll('[data-i18n]')) originals.set(el, el.textContent);
+for (const el of document.querySelectorAll('[data-i18n-html]')) originals.set(el, el.innerHTML);
+for (const el of document.querySelectorAll('img[data-zh-src]')) originals.set(el, [el.getAttribute('src'), el.alt, el.width, el.height]);
+const hrefs = new Map();
+for (const el of document.querySelectorAll('[data-zh-href]')) hrefs.set(el, el.getAttribute('href'));
+const t = (key) => (lang === 'zh' && I18N.zh[key]) || null;
+
+function buildWall() {
+  const wall = $('wall');
+  wall.innerHTML = '';
+  for (const [tool, name, title, w, h] of GALLERY) {
+    const a = document.createElement('a');
+    a.className = `tile${/\.zh$|xiyouji/.test(name) ? ' zh' : ''}`;
+    a.style.setProperty('--r', (w / h).toFixed(3));
+    a.style.setProperty('--c', `var(--${tool})`);
+    a.href = tool === 'iceberg' ? `${SITE}iceberg-anything/examples/${name}.html` : `${SITE}${tool}-anything/examples/${name}.png`;
+    const img = document.createElement('img');
+    img.src = `img/g-${tool}-${name}.webp`; img.width = w; img.height = h; img.loading = 'lazy'; img.alt = title;
+    const cap = document.createElement('span');
+    const b = document.createElement('b'); b.textContent = title;
+    const dot = document.createElement('i');
+    cap.title = `${title} · ${KIND[lang][tool]}`;
+    cap.append(dot, b);
+    a.append(img, cap);
+    wall.append(a);
+  }
+}
+
+function applyLang() {
+  const zh = lang === 'zh';
+  document.documentElement.lang = zh ? 'zh-CN' : 'en';
+  document.title = zh ? I18N.zh['meta.title'] : pageMeta.title;
+  metaDesc.content = zh ? I18N.zh['meta.desc'] : pageMeta.desc;
+  for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n) || originals.get(el);
+  for (const el of document.querySelectorAll('[data-i18n-html]')) el.innerHTML = t(el.dataset.i18nHtml) || originals.get(el);
+  for (const el of document.querySelectorAll('img[data-zh-src]')) {
+    const [src, alt, w, h] = originals.get(el);
+    el.src = zh ? el.dataset.zhSrc : src; el.alt = zh ? el.dataset.zhAlt : alt;
+    el.removeAttribute('width'); el.removeAttribute('height');
+  }
+  for (const el of document.querySelectorAll('[data-zh-href]')) el.href = zh ? el.dataset.zhHref : hrefs.get(el);
+  for (const el of document.querySelectorAll('[data-lang-href]')) el.href = el.href.split('?')[0] + `?lang=${lang}`;
+  $('lang').textContent = zh ? 'EN' : '中文';
+  buildWall();
+}
+
+let toastTimer;
+function toast(msg) { const el = $('toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('on'), 1400); }
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.copy');
+  if (!btn) return;
+  const code = btn.closest('.cmd, .box').querySelector('code').textContent;
+  try { await navigator.clipboard.writeText(code); toast(t('copied') || 'Copied'); } catch { toast(code); }
+});
+$('lang').onclick = () => {
+  lang = lang === 'zh' ? 'en' : 'zh';
+  try { localStorage.setItem('anything-lang', lang); } catch { /* storage unavailable */ }
+  applyLang();
+};
+applyLang();
+</script>
+</body>
+</html>

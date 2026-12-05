@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://zszdsze.github.io/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zszdsze.github.io/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zszdsze.github.io/"/>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/metro-anything/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zszdsze.github.io/metro-anything/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/metro-anything/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zszdsze.github.io/metro-anything/"/>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/periodic-anything/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zszdsze.github.io/periodic-anything/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/periodic-anything/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zszdsze.github.io/periodic-anything/"/>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/iceberg-anything/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zszdsze.github.io/iceberg-anything/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/iceberg-anything/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zszdsze.github.io/iceberg-anything/"/>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/iceberg-anything/examples/claude-code.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/iceberg-anything/examples/llm.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/iceberg-anything/examples/llm.zh.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/iceberg-anything/examples/xiyouji.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+</urlset>

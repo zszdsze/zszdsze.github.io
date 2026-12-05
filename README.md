@@ -1,0 +1,12 @@
+# zszdsze.github.io
+
+The home page of the **-anything series**: open-source agent skills that turn anything into a picture.
+**-anything 系列**的主页：把任何东西画成一张图的开源 Agent Skills。
+
+| | | |
+|---|---|---|
+| 🚇 [**metro-anything**](https://github.com/zszdsze/metro-anything) | subway maps · 地铁线路图 | [playground](https://zszdsze.github.io/metro-anything/) |
+| ⚛️ [**periodic-anything**](https://github.com/zszdsze/periodic-anything) | periodic tables · 元素周期表 | [playground](https://zszdsze.github.io/periodic-anything/) |
+| 🧊 [**iceberg-anything**](https://github.com/zszdsze/iceberg-anything) | iceberg charts · 冰山图 | [playground](https://zszdsze.github.io/iceberg-anything/) |
+
+Live at **https://zszdsze.github.io/**. A static page with no build step: `index.html`, the images in `img/`, and `robots.txt` and `sitemap.xml` for the whole site.
