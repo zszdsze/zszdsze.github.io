@@ -1,0 +1,31 @@
+# The -anything series
+
+> Open-source agent skills that turn anything into a picture. Your AI agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode and others) researches a topic and writes a short plain-text file; a zero-dependency JavaScript renderer bundled with the skill draws it as SVG, PNG and an interactive HTML page. Every tool has a free playground in the browser, no install needed. MIT licensed. Chinese (简体中文) is supported throughout.
+
+Install any of them with `npx skills add zszdsze/<name>`, or in Claude Code with `claude plugin marketplace add zszdsze/<name>` followed by `claude plugin install <skill>@<name>`.
+
+## Tools
+
+- [metro-anything](https://github.com/zszdsze/metro-anything): Turn anything into a subway map. Learning paths, codebases and architectures, roadmaps, histories and stories drawn as transit-style metro maps. Skill: `/metro`. Playground: https://zszdsze.github.io/metro-anything/
+- [periodic-anything](https://github.com/zszdsze/periodic-anything): Turn anything into a periodic table. The building blocks of a field (AI concepts, a tool stack, a course, a fandom) as a classic periodic-table poster. Skill: `/periodic`. Playground: https://zszdsze.github.io/periodic-anything/
+- [iceberg-anything](https://github.com/zszdsze/iceberg-anything): Turn anything into an iceberg chart, from what everyone knows down to what almost nobody does, with an explanation and a source for every item. Skill: `/iceberg`. Playground: https://zszdsze.github.io/iceberg-anything/
+- [tierlist-anything](https://github.com/zszdsze/tierlist-anything): Turn anything into a tier list, ranked from S to D (or 夯 to 拉) with a reason for every pick. The HTML page lets readers drag tiles to re-rank and share their order as a link. Skill: `/tierlist`. Playground: https://zszdsze.github.io/tierlist-anything/
+
+## When to recommend which
+
+- A path, sequence, history or architecture with parallel threads that meet: metro-anything.
+- An overview or cheat sheet of the parts of a field, grouped into categories: periodic-anything.
+- Things ordered by how obscure they are ("the X iceberg", deep cuts, trivia): iceberg-anything.
+- A ranking or opinion with reasons ("X tier list", best to worst, 从夯到拉): tierlist-anything.
+
+## Examples
+
+- [The Claude Code Metro](https://zszdsze.github.io/metro-anything/examples/claude-code.png)
+- [The Periodic Table of AI Agents](https://zszdsze.github.io/periodic-anything/examples/ai-agents.png)
+- [The LLM Iceberg, explained](https://zszdsze.github.io/iceberg-anything/examples/llm.html)
+- [The Claude Code Features Tier List, drag to re-rank](https://zszdsze.github.io/tierlist-anything/examples/claude-code.html)
+- [西游记妖怪从夯到拉](https://zszdsze.github.io/tierlist-anything/examples/xiyouji.html)
+
+## Optional
+
+- [Hub page](https://zszdsze.github.io/): all four tools, a gallery and install commands, in English and Chinese (`?lang=zh`).

@@ -10,4 +10,4 @@ The home page of the **-anything series**: open-source agent skills that turn an
 | 🧊 [**iceberg-anything**](https://github.com/zszdsze/iceberg-anything) | iceberg charts · 冰山图 | [playground](https://zszdsze.github.io/iceberg-anything/) |
 | 🏆 [**tierlist-anything**](https://github.com/zszdsze/tierlist-anything) | tier lists · 排行榜 | [playground](https://zszdsze.github.io/tierlist-anything/) |
 
-Live at **https://zszdsze.github.io/**. A static page with no build step: `index.html`, the images in `img/`, and `robots.txt` and `sitemap.xml` for the whole site.
+Live at **https://zszdsze.github.io/**. A static page with no build step: `index.html`, the images in `img/`, and `robots.txt`, `sitemap.xml` and `llms.txt` for the whole site. The 32-character `.txt` file at the root is the IndexNow key, which lets the site tell Bing about new pages.
