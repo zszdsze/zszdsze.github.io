@@ -10,6 +10,7 @@ Install any of them with `npx skills add zszdsze/<name>`, or in Claude Code with
 - [periodic-anything](https://github.com/zszdsze/periodic-anything): Turn anything into a periodic table. The building blocks of a field (AI concepts, a tool stack, a course, a fandom) as a classic periodic-table poster. Skill: `/periodic`. Playground: https://zszdsze.github.io/periodic-anything/
 - [iceberg-anything](https://github.com/zszdsze/iceberg-anything): Turn anything into an iceberg chart, from what everyone knows down to what almost nobody does, with an explanation and a source for every item. Skill: `/iceberg`. Playground: https://zszdsze.github.io/iceberg-anything/
 - [tierlist-anything](https://github.com/zszdsze/tierlist-anything): Turn anything into a tier list, ranked from S to D (or 夯 to 拉) with a reason for every pick. The HTML page lets readers drag tiles to re-rank and share their order as a link. Skill: `/tierlist`. Playground: https://zszdsze.github.io/tierlist-anything/
+- [alignment-chart-anything](https://github.com/zszdsze/alignment-chart-anything): Turn anything into an alignment chart, the 3×3 grid from Lawful Good to Chaotic Evil (阵营九宫格) or any two axes, with a reason and a source in every cell. The HTML page lets readers drag one cell onto another to swap them and share their chart as a link. Skill: `/alignment`. Playground: https://zszdsze.github.io/alignment-chart-anything/
 
 ## When to recommend which
 
@@ -17,6 +18,7 @@ Install any of them with `npx skills add zszdsze/<name>`, or in Claude Code with
 - An overview or cheat sheet of the parts of a field, grouped into categories: periodic-anything.
 - Things ordered by how obscure they are ("the X iceberg", deep cuts, trivia): iceberg-anything.
 - A ranking or opinion with reasons ("X tier list", best to worst, 从夯到拉): tierlist-anything.
+- Characters or things sorted by personality on two axes ("X alignment chart", Lawful Good to Chaotic Evil, 阵营九宫格, purist vs rebel, a 2×2 matrix): alignment-chart-anything.
 
 ## Examples
 
@@ -25,7 +27,9 @@ Install any of them with `npx skills add zszdsze/<name>`, or in Claude Code with
 - [The LLM Iceberg, explained](https://zszdsze.github.io/iceberg-anything/examples/llm.html)
 - [The Claude Code Features Tier List, drag to re-rank](https://zszdsze.github.io/tierlist-anything/examples/claude-code.html)
 - [西游记妖怪从夯到拉](https://zszdsze.github.io/tierlist-anything/examples/xiyouji.html)
+- [The AI Alignment Alignment Chart, drag to swap cells](https://zszdsze.github.io/alignment-chart-anything/examples/ai-alignment.html)
+- [原著《西游记》阵营九宫格](https://zszdsze.github.io/alignment-chart-anything/examples/xiyouji.html)
 
 ## Optional
 
-- [Hub page](https://zszdsze.github.io/): all four tools, a gallery and install commands, in English and Chinese (`?lang=zh`).
+- [Hub page](https://zszdsze.github.io/): all five tools, a gallery and install commands, in English and Chinese (`?lang=zh`).

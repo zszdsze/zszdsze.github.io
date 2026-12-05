@@ -67,4 +67,27 @@
     <loc>https://zszdsze.github.io/tierlist-anything/examples/breakfast.html</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
+  <url>
+    <loc>https://zszdsze.github.io/alignment-chart-anything/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zszdsze.github.io/alignment-chart-anything/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/alignment-chart-anything/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zszdsze.github.io/alignment-chart-anything/"/>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/alignment-chart-anything/examples/ai-alignment.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/alignment-chart-anything/examples/claude-code.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/alignment-chart-anything/examples/xiyouji.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://zszdsze.github.io/alignment-chart-anything/examples/ai-agent.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
 </urlset>
